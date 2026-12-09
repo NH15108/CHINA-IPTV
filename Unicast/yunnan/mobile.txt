@@ -19,7 +19,6 @@ CCTV15,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225583/1.m3u8
 CCTV16,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226317/1.m3u8
 CCTV17,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226037/1.m3u8
 CCTV4K,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226398/1.m3u8
-中国天气,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226355/1.m3u8
 CGTN,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226109/1.m3u8
 CGTN西语,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226147/1.m3u8
 CGTN法语,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226149/1.m3u8
@@ -63,12 +62,21 @@ CGTN纪录,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226113/1.m3u8
 兵团卫视,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225647/1.m3u8
 农林卫视,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225887/1.m3u8
 
-地方,#genre#
+少儿,#genre#
 北京KAKU少儿,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225801/1.m3u8
 哈哈炫动,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225673/1.m3u8
 广东嘉佳卡通,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225889/1.m3u8
 金鹰卡通,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225669/1.m3u8
-金鹰纪实,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225925/1.m3u8
+动漫秀场,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226347/1.m3u8
+优漫卡通,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225885/1.m3u8
+
+地方,#genre#
+寻甸,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226319/1.m3u8
+昆明春城民生,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225617/1.m3u8
+昆明教育,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225985/1.m3u8
+昆明经济生活,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225625/1.m3u8
+昆明新闻综合,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225627/1.m3u8
+昆明影视综艺,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225619/1.m3u8
 云南都市,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225819/1.m3u8
 云南娱乐,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225813/1.m3u8
 云南影视,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225811/1.m3u8
@@ -81,15 +89,8 @@ CETV4,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226335/1.m3u8
 山东教育卫视,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225883/1.m3u8
 
 其它,#genre#
-寻甸,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226319/1.m3u8
-昆明春城民生,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225617/1.m3u8
-昆明教育,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225985/1.m3u8
-昆明经济生活,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225625/1.m3u8
-昆明新闻综合,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225627/1.m3u8
-昆明影视综艺,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225619/1.m3u8
 4K修复1,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226290/1.m3u8
-动漫秀场,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226347/1.m3u8
-优漫卡通,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225885/1.m3u8
+金鹰纪实,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225925/1.m3u8
 百姓健康,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226336/1.m3u8
 财富天下,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226338/1.m3u8
 四海钓鱼,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226343/1.m3u8
@@ -106,3 +107,4 @@ CETV4,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226335/1.m3u8
 云南移动,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225865/1.m3u8
 中华特产,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226345/1.m3u8
 多彩文体4K,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226376/1.m3u8
+中国天气,http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221226355/1.m3u8
